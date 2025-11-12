@@ -1,0 +1,105 @@
+//----------------------------------------------------------------------------------
+// G1 Support
+//----------------------------------------------------------------------------------
+void g1(g_code_data_t *data)
+
+//Dwell for specified number of S seconds and P milliseconds
+void g4(g_code_data_t *data)
+
+/// @brief Home all axes
+///
+/// Per <a href="http://reprap.org/wiki/G-code#G28:_Move_to_Origin"> Reprap Marlin</a>
+///
+/// This causes the RepRap machine to move back to its X, Y and Z zero endstops, a process known as "homing". It does so accelerating, so as to get there fast. But when it arrives it backs off by 1 mm in each direction slowly, then moves back slowly to the stop. This ensures more accurate positioning.
+/// If you add coordinates, then just the axes with coordinates specified will be zeroed. Thus
+/// \code
+/// G28 X0 Y72.3
+/// \endcode
+/// will zero the X and Y axes, but not Z. The actual coordinate values are ignored.
+///
+void g28(g_code_data_t *data)
+
+// Set g1 move mode to absolute
+void g90()
+
+// Set g1 move mode to relative
+void g91()
+
+// Set position
+void g92(g_code_data_t *data)
+
+// Pause Job
+void m0()
+
+// Job cancel
+void m1()
+
+// Enable all motors
+void m17(g_code_data_t *data)
+
+// Disable all motors
+void m18()
+
+// Unpause Job
+void m24()
+
+// Pause Job
+void m25()
+
+// Output time since start of job
+void m31()
+
+//Set extruder 1 target temperature in degrees celsius
+void m104(g_code_data_t *data)
+
+//Read extruder temperature in degrees celsius
+void m105()
+
+/*
+ * @name m106(speed)
+ * @brief This is a private function to the gcode parser to handle M106, M106 SXXX, and M107 gcode commands.
+ * NOTE: post firmware 0.11, the fan off gcodes M107 and M106 S0 are ignored to prevent jamming.  To force fan off, use gcode S1 S107 instead.
+ * @param speed - if > 0, turns fan on, otherwise does nothing.
+ */
+void m106(int speed)
+
+// Set extruder temp (call m104), and wait till temp is achieved
+void m109(g_code_data_t *data)
+
+// Output position to serial port
+void m114()
+
+// M302 - Allow cold extrudes
+void m302(bool extrude_override)
+
+void m400Wrapper(void)
+
+// Wait for bed temperature to reach target temperature
+void m190(g_code_data_t *data)
+
+// set max acceleration in mm/s2
+void m201(g_code_data_t *data)
+
+// set max speed in mm/s
+void m203(g_code_data_t *data)
+
+//Blind Move
+void n2(g_code_data_t *data)
+
+//Destick
+void n3(g_code_data_t *data)
+
+// Turn trace on/off
+void n6(g_code_data_t *data)
+
+//Turn on Path Planner
+void n7(g_code_data_t *data)
+
+//Force Fan Off - needs S == 107
+void n8(g_code_data_t *data)
+
+// reset or enter dfu mode if S == 1
+void n9(g_code_data_t *data)
+
+//Button press - needs S == 123
+void s1(g_code_data_t *data)

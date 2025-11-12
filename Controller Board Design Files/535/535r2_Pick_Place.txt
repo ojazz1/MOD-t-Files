@@ -1,0 +1,272 @@
+Designator Footprint               Mid X         Mid Y         Ref X         Ref Y         Pad X         Pad Y TB      Rotation Comment        
+
+R85        R_0201_Yageo      5452.484mil  -2146.893mil   5465.279mil  -2146.893mil   5465.279mil  -2146.893mil  T        180.00 No Load        
+R84        R_0201_Yageo      5452.484mil  -2097.492mil   5465.279mil  -2097.492mil   5465.279mil  -2097.492mil  T        180.00 No Load        
+R80        R_0201_Yageo      5452.431mil  -2047.938mil   5465.226mil  -2047.938mil   5465.226mil  -2047.938mil  T        180.00 No Load        
+R55        R_0402_Pan        4332.651mil   -2759.73mil   4352.828mil   -2759.73mil   4352.828mil   -2759.73mil  T        180.00 Res1           
+R54        R_0402_Pan        4333.658mil  -2714.221mil   4313.481mil  -2714.221mil   4313.481mil  -2714.221mil  T        360.00 Res1           
+R52        R_0402_Pan        4331.667mil  -2809.273mil   4351.844mil  -2809.273mil   4351.844mil  -2809.273mil  T        180.00 Res1           
+R51        R_0402_Pan        4336.383mil  -3403.476mil    4356.56mil  -3403.476mil    4356.56mil  -3403.476mil  T        180.00 Res1           
+R50        R_0402_Pan        4332.637mil  -2660.889mil    4312.46mil  -2660.889mil    4312.46mil  -2660.889mil  T        360.00 Res1           
+R49        R_0402_Pan        2342.432mil   -366.902mil   2342.432mil   -346.725mil   2342.432mil   -346.725mil  T        270.00 47K            
+R47        R_0402_Pan        2285.364mil   -650.893mil   2285.364mil    -671.07mil   2285.364mil    -671.07mil  T         90.00 47K            
+R28        R_0402_Pan        2318.386mil    -580.34mil   2338.563mil    -580.34mil   2338.563mil    -580.34mil  T        180.00 47K            
+P2         Berg_Strip,_2_pin_-_english   5704.581mil  -1825.707mil   5704.581mil  -1775.707mil   5704.581mil  -1775.707mil  T        270.00 Bergstick 2 pos
+R70        R_0402_Pan        4433.909mil  -1570.665mil   4433.909mil  -1550.488mil   4433.909mil  -1550.488mil  T        270.00 Res1           
+R69        R_0402_Pan        3840.823mil      -3520mil       3861mil      -3520mil       3861mil      -3520mil  T        180.00 100            
+D7         BAS70_Diodes_Inc   4428.557mil  -3517.178mil   4389.187mil  -3479.776mil   4467.927mil  -3517.178mil  T        270.00 Schottky low leakage
+TP5        TestPoint         5082.194mil  -3084.524mil   5082.194mil  -3084.524mil   5082.194mil  -3084.524mil  T         90.00 Testpoint 1.0mm
+TP4        TestPoint         5035.194mil  -3183.524mil   5035.194mil  -3183.524mil   5035.194mil  -3183.524mil  T         90.00 Testpoint 1.0mm
+TP3        TestPoint         4787.194mil  -3058.524mil   4787.194mil  -3058.524mil   4787.194mil  -3058.524mil  T         90.00 Testpoint 1.0mm
+TP2        TestPoint             4693mil      -3053mil       4693mil      -3053mil       4693mil      -3053mil  T         90.00 Testpoint 1.0mm
+R114       R_0402_Pan        4686.568mil  -3220.766mil   4686.568mil  -3240.943mil   4686.568mil  -3240.943mil  T         90.00 10K            
+R113       R_0402_Pan        5240.496mil   -2154.16mil   5260.673mil   -2154.16mil   5260.673mil   -2154.16mil  T        180.00 100K           
+R112       R_0402_Pan        5000.371mil  -3100.524mil   4980.194mil  -3100.524mil   4980.194mil  -3100.524mil  T        360.00 100K           
+R111       R_0402_Pan        4889.835mil  -3257.188mil   4910.012mil  -3257.188mil   4910.012mil  -3257.188mil  T        180.00 No Load        
+R83        R_0402_Pan        4862.381mil  -3328.323mil   4862.381mil  -3308.146mil   4862.381mil  -3308.146mil  T        270.00 No Load        
+R82        R_0402_Pan        5108.102mil  -2118.771mil   5108.102mil  -2098.594mil   5108.102mil  -2098.594mil  T        270.00 0              
+R81        R_0402_Pan        5152.818mil  -2118.771mil   5152.818mil  -2098.594mil   5152.818mil  -2098.594mil  T        270.00 0              
+R78        R_0402_Pan        4649.904mil  -2745.936mil   4649.904mil  -2766.113mil   4649.904mil  -2766.113mil  T         90.00 3.3K           
+R75        R_0402_Pan         4843.07mil   -2073.76mil    4843.07mil  -2093.937mil    4843.07mil  -2093.937mil  T         90.00 No Load        
+R44        R_0402_Pan        5251.921mil  -3328.774mil   5251.921mil  -3308.597mil   5251.921mil  -3308.597mil  T        270.00 0              
+R4         R_0402_Pan_no_outline   5267.214mil  -2038.689mil   5267.214mil  -2018.512mil   5267.214mil  -2018.512mil  T        270.00 100K           
+P6         Berg_Strip,_r10x2,_20_pin_-_reverse       5037mil  -3504.683mil       5487mil  -3554.683mil       5487mil  -3554.683mil  T        180.00 Bergstick 10x2_1
+L9         L_0402_Pan_-_no-outline       5428mil  -2802.942mil       5428mil  -2823.611mil       5428mil  -2823.611mil  T         90.00 No Load        
+L6         L_0402_Pan_-_no-outline   5569.331mil      -2967mil       5590mil      -2967mil       5590mil      -2967mil  T        180.00 2.2nH          
+J10        Berg_Strip,_r10x2,_20_pin_-_reverse   5052.387mil  -1804.203mil   5502.387mil  -1854.203mil   5502.387mil  -1854.203mil  T        180.00 Bergstick 10x2_1
+R174       R_0402_Pan        1760.562mil    -2173.2mil   1760.562mil  -2193.377mil   1760.562mil  -2193.377mil  T         90.00 Res1           
+R173       R_0402_Pan        1694.628mil  -2173.523mil   1694.628mil  -2153.345mil   1694.628mil  -2153.345mil  T        270.00 Res1           
+P8         MOLEX_53047-1210   1320.866mil  -2834.646mil   1320.866mil  -2563.976mil   1320.866mil  -2563.976mil  T         90.00 Molex 53047-1210
+R72        R_0402_Pan        3269.283mil  -3412.405mil   3249.106mil  -3412.405mil   3249.106mil  -3412.405mil  T        360.00 100            
+R71        R_0402_Pan        3374.892mil  -3389.374mil   3374.892mil  -3409.551mil   3374.892mil  -3409.551mil  T         90.00 10K            
+P13        NMTR_6_pin_special   2545.276mil  -3503.937mil   2295.276mil  -3503.937mil   2295.276mil  -3503.937mil  T        360.00 Generic 6 pin  
+P12        NMTR_6_pin_special   3568.898mil    -157.48mil   3818.898mil    -157.48mil   3818.898mil    -157.48mil  T        180.00 Generic 6 pin  
+P10        NMTR_3_pin_special   3376.378mil  -3503.937mil   3476.378mil  -3503.937mil   3476.378mil  -3503.937mil  T        180.00 Generic 3 pin  
+P4         NMTR_2_pin_special   2705.905mil    -157.48mil   2655.905mil    -157.48mil   2655.905mil    -157.48mil  T          0.00 Generic 2 pin  
+FB2        R_0603_Pan        3528.236mil  -3398.612mil   3499.692mil  -3398.612mil   3499.692mil  -3398.612mil  T        360.00 30 Ohm         
+P9         MOLEX_53047-1010   1320.866mil  -2165.354mil   1320.866mil  -1943.898mil   1320.866mil  -1943.898mil  T         90.00 Molex 53047-1010
+R67        R_0402_Pan        4951.198mil  -3327.972mil   4951.198mil  -3307.795mil   4951.198mil  -3307.795mil  T        270.00 No Load        
+R61        R_0402_Pan         831.783mil   -848.047mil     851.96mil   -848.047mil     851.96mil   -848.047mil  T        180.00 10K            
+R60        R_0402_Pan         833.311mil   -933.574mil    853.488mil   -933.574mil    853.488mil   -933.574mil  T        180.00 10K            
+D6         BAS70_Diodes_Inc    686.786mil   -944.004mil    724.188mil   -904.634mil    686.786mil   -983.374mil  T        180.00 Schottky low leakage
+R59        R_0402_Pan         2315.78mil  -1854.926mil   2295.603mil  -1854.926mil   2295.603mil  -1854.926mil  T        360.00 0 ohm          
+C68        K_0402_C_-_no_outline     5571.5mil      -2727mil       5553mil      -2727mil       5553mil      -2727mil  T        360.00                
+C67        K_0402_C_-_no_outline       5590mil  -2914.005mil       5590mil  -2895.505mil       5590mil  -2895.505mil  T        270.00 10pF           
+R53        R_0402_Pan        5393.334mil  -1459.948mil   5393.334mil  -1480.125mil   5393.334mil  -1480.125mil  T         90.00 470            
+LD1        D0603_Liteon_fine_silk   5425.583mil  -1570.443mil   5396.056mil  -1570.443mil   5396.056mil  -1570.443mil  T        360.00 Green          
+U2         MUC10A_N          4898.046mil   -652.043mil   4898.046mil   -652.043mil   4817.337mil   -612.672mil  T        360.00 LM25011MY/NOPB 
+D5         Diodes_Inc_SMA    1507.144mil  -1801.529mil   1428.404mil  -1801.529mil   1428.404mil  -1801.529mil  T        360.00 Schottky Diode 
+D4         Diodes_Inc_SMA    1383.514mil  -1310.488mil   1462.254mil  -1310.488mil   1462.254mil  -1310.488mil  T        180.00 Schottky Diode 
+C165       K_0402_C          1648.878mil  -2020.544mil   1648.878mil  -2039.044mil   1648.878mil  -2039.044mil  T         90.00 100pF          
+C49        K_0402_C          1211.972mil  -1495.369mil   1211.972mil  -1476.869mil   1211.972mil  -1476.869mil  T        270.00 100pF          
+C63        K_0402_C          1547.775mil   -436.586mil   1566.275mil   -436.586mil   1566.275mil   -436.586mil  T        180.00 100pF          
+C62        K_0402_C          2636.475mil   -429.381mil   2654.975mil   -429.381mil   2654.975mil   -429.381mil  T        180.00 100pF          
+C61        K_0402_C          2675.603mil   -271.009mil   2657.103mil   -271.009mil   2657.103mil   -271.009mil  T        360.00 100pF          
+C60        K_0402_C           720.463mil  -1420.697mil    738.963mil  -1420.697mil    738.963mil  -1420.697mil  T        180.00 100pF          
+ANT1       AH316M             5729.19mil  -2462.497mil     5808.1mil    -2368.7mil   5650.278mil  -2556.294mil  T        270.00 AH316M245001-T 
+C1_EMtr    EEE-FK1H101P      2407.646mil  -2990.944mil   2407.646mil   -2851.18mil   2407.646mil   -2851.18mil  T          0.00 100uF          
+C1_XMtr    EEE-FK1H101P      3059.147mil  -2882.831mil   3059.147mil  -3022.595mil   3059.147mil  -3022.595mil  T        180.00 100uF          
+C1_YMtr    EEE-FK1H101P      4032.933mil   -700.248mil   4032.933mil   -560.485mil   4032.933mil   -560.485mil  T        360.00 100uF          
+C1_ZMtr    EEE-FK1H101P      3622.505mil  -1451.702mil   3622.505mil  -1591.466mil   3622.505mil  -1591.466mil  T        180.00 100uF          
+C2_EMtr    C_0805_(2012)_Murata   2161.583mil  -2888.582mil   2161.583mil   -2851.18mil   2161.583mil   -2851.18mil  T        270.00 0.22uF         
+C2_XMtr    C_0805_(2012)_Murata    3305.21mil  -2985.193mil    3305.21mil  -3022.595mil    3305.21mil  -3022.595mil  T         90.00 0.22uF         
+C2_YMtr    C_0805_(2012)_Murata    3786.87mil   -597.886mil    3786.87mil   -560.485mil    3786.87mil   -560.485mil  T        270.00 0.22uF         
+C2_ZMtr    C_0805_(2012)_Murata   3868.568mil  -1554.064mil   3868.568mil  -1591.466mil   3868.568mil  -1591.466mil  T         90.00 0.22uF         
+C3_EMtr    K_0402_C          2024.973mil  -2742.913mil   2043.473mil  -2742.913mil   2043.473mil  -2742.913mil  T        180.00 100pF          
+C3_XMtr    K_0402_C          2873.126mil  -3238.625mil   2891.626mil  -3238.625mil   2891.626mil  -3238.625mil  T        180.00 100pF          
+C3_YMtr    K_0402_C          3699.327mil   -342.183mil   3680.827mil   -342.183mil   3680.827mil   -342.183mil  T        360.00 100pF          
+C3_ZMtr    K_0402_C          4005.178mil  -1699.734mil   3986.678mil  -1699.734mil   3986.678mil  -1699.734mil  T        360.00 100pF          
+C4_EMtr    K_0402_C           1934.02mil  -2742.913mil    1915.52mil  -2742.913mil    1915.52mil  -2742.913mil  T        360.00 100pF          
+C4_XMtr    K_0402_C          2874.951mil   -3298.85mil   2893.451mil   -3298.85mil   2893.451mil   -3298.85mil  T        180.00 100pF          
+C4_YMtr    K_0402_C          3472.184mil   -344.096mil   3490.684mil   -344.096mil   3490.684mil   -344.096mil  T        180.00 100pF          
+C4_ZMtr    K_0402_C          4096.131mil  -1699.734mil   4114.631mil  -1699.734mil   4114.631mil  -1699.734mil  T        180.00 100pF          
+C5_EEnc    K_0402_C          1607.138mil  -3060.118mil   1588.638mil  -3060.118mil   1588.638mil  -3060.118mil  T        360.00 100pF          
+C5_XEnc    K_0402_C          3033.974mil  -3383.705mil   3015.474mil  -3383.705mil   3015.474mil  -3383.705mil  T        360.00 100pF          
+C5_YEnc    K_0402_C          3114.758mil   -470.043mil   3096.258mil   -470.043mil   3096.258mil   -470.043mil  T        360.00 100pF          
+C5_ZEnc    K_0402_C          1591.887mil  -2776.862mil   1591.887mil  -2795.362mil   1591.887mil  -2795.362mil  T         90.00 100pF          
+C6_EEnc    K_0402_C           1606.01mil  -3134.536mil    1587.51mil  -3134.536mil    1587.51mil  -3134.536mil  T          0.00 100pF          
+C6_XEnc    K_0402_C           3035.79mil  -3442.729mil    3017.29mil  -3442.729mil    3017.29mil  -3442.729mil  T        360.00 100pF          
+C6_YEnc    K_0402_C          3008.755mil   -468.273mil   3027.255mil   -468.273mil   3027.255mil   -468.273mil  T        180.00 100pF          
+C6_ZEnc    K_0402_C          1609.088mil  -2861.924mil   1590.588mil  -2861.924mil   1590.588mil  -2861.924mil  T        360.00 100pF          
+C7         C_0805_(2012)_Murata   5043.715mil   -533.932mil   5006.314mil   -533.932mil   5006.314mil   -533.932mil  T        360.00 Cbst_1         
+C8         C_1206(3216)_TDK    4868.42mil   -494.562mil   4868.519mil   -494.562mil   4803.361mil   -494.562mil  T        360.00 Cinx_1         
+C9         C_0805_(2012)_Murata    681.937mil   -563.348mil    681.937mil   -525.947mil    681.937mil   -525.947mil  T        270.00 0.1uF          
+C10        C_0805_(2012)_Murata   1401.388mil   -508.332mil   1363.987mil   -508.332mil   1363.987mil   -508.332mil  T        360.00 0.1uF          
+C11        EEE-FK1H101P       815.934mil   -225.316mil    955.697mil   -225.316mil    955.697mil   -225.316mil  T        270.00 100uF          
+C12        C_0603(1608)_TDK   5238.865mil   -434.523mil   5238.865mil   -434.523mil   5266.424mil   -434.523mil  T        180.00 10uF           
+C13        K_0402_C           4574.59mil   -690.147mil    4574.59mil   -671.647mil    4574.59mil   -671.647mil  T        270.00 Css_1          
+C14        C_1206(3216)_TDK   4691.353mil   -651.944mil   4691.353mil   -652.043mil   4691.353mil   -586.885mil  T        270.00 Cin_1          
+C15        K_0402_C          2140.292mil  -1555.714mil   2158.792mil  -1555.714mil   2158.792mil  -1555.714mil  T        180.00 100nF          
+C16        K_0402_C           2306.43mil   -907.292mil    2306.43mil   -925.792mil    2306.43mil   -925.792mil  T         90.00 100nF          
+C17        K_0402_C          2974.536mil  -1083.273mil   2956.036mil  -1083.273mil   2956.036mil  -1083.273mil  T        360.00 100nF          
+C18        K_0402_C          2954.851mil  -1516.343mil   2936.351mil  -1516.343mil   2936.351mil  -1516.343mil  T        360.00 100nF          
+C19        K_0402_C           2503.28mil  -1741.536mil    2503.28mil  -1723.036mil    2503.28mil  -1723.036mil  T        270.00 100nF          
+C20        K_0402_C          1563.393mil  -2203.531mil   1581.893mil  -2203.531mil   1581.893mil  -2203.531mil  T        180.00 100nF          
+C21        C_0805_(2012)_Murata   4806.511mil   -336.098mil   4806.511mil   -373.499mil   4806.511mil   -373.499mil  T         90.00 0.1uF          
+C22        K_0402_C           2234.58mil  -1936.418mil    2234.58mil  -1917.918mil    2234.58mil  -1917.918mil  T        270.00 100nF          
+C23        K_0402_C          1498.118mil  -2734.877mil   1516.618mil  -2734.877mil   1516.618mil  -2734.877mil  T        180.00 100nF          
+C24        K_0402_C          5326.949mil  -1307.953mil   5326.949mil  -1289.453mil   5326.949mil  -1289.453mil  T        270.00 100nF          
+C25        K_0402_C          5508.134mil  -2313.539mil   5508.134mil  -2332.039mil   5508.134mil  -2332.039mil  T         90.00 100nF          
+C26        K_0603(1608)_C    2119.422mil  -1634.454mil   2119.422mil  -1634.454mil   2150.918mil  -1634.454mil  T        180.00 4.7uF          
+C27        K_1210_C          2872.942mil  -1793.792mil   2872.942mil  -1734.737mil   2872.942mil  -1734.737mil  T        270.00 10uF           
+C28        K_0402_C          2746.442mil  -1763.591mil   2746.442mil  -1782.091mil   2746.442mil  -1782.091mil  T         90.00 10nF           
+C29        K_0402_C          2659.576mil  -1782.091mil   2641.076mil  -1782.091mil   2641.076mil  -1782.091mil  T        360.00 1uF            
+C30        K_0402_C          2659.576mil  -1723.036mil   2641.076mil  -1723.036mil   2641.076mil  -1723.036mil  T        360.00 10nF           
+C31        C_0603(1608)_TDK   4595.046mil  -1254.106mil   4595.046mil  -1254.106mil   4595.046mil  -1281.665mil  T         90.00 10uF           
+C32        C_0603(1608)_TDK   4596.046mil  -1406.106mil   4596.046mil  -1406.106mil   4596.046mil  -1378.547mil  T        270.00 10uF           
+C33        C_0603(1608)_TDK   1971.406mil   -1910.91mil   1971.406mil   -1910.91mil   1971.406mil  -1883.351mil  T        270.00 Cin            
+C34        C_0603(1608)_TDK   2099.359mil  -1790.737mil   2099.359mil  -1790.737mil   2126.918mil  -1790.737mil  T        180.00 Cout           
+C35        K_0402_C          3808.586mil  -2331.819mil   3808.586mil  -2350.319mil   3808.586mil  -2350.319mil  T         90.00 0.1uF          
+C36        K_0402_C          3770.935mil  -3446.286mil   3770.935mil  -3464.786mil   3770.935mil  -3464.786mil  T         90.00 0.1uF          
+C37        K_0402_C          5414.839mil  -1026.098mil   5414.839mil  -1007.598mil   5414.839mil  -1007.598mil  T        270.00 100pF          
+C38        K_0402_C          5463.716mil  -1369.715mil   5463.716mil  -1388.215mil   5463.716mil  -1388.215mil  T         90.00 100pF          
+C39        K_0402_C          2600.942mil  -1928.237mil   2600.942mil  -1946.737mil   2600.942mil  -1946.737mil  T         90.00 18pF           
+C40        K_0402_C          2389.942mil  -1938.237mil   2389.942mil  -1956.737mil   2389.942mil  -1956.737mil  T         90.00 18pF           
+C41        K_0402_C            1792.7mil  -1412.172mil     1774.2mil  -1412.172mil     1774.2mil  -1412.172mil  T        360.00 0.1uF          
+C42        K_0402_C           829.224mil   -769.392mil    810.724mil   -769.392mil    810.724mil   -769.392mil  T          0.00 0.1uF          
+C43        K_0402_C           723.172mil   -807.264mil    723.172mil   -788.764mil    723.172mil   -788.764mil  T        270.00 10nF           
+C44        K_0402_C          2971.398mil  -2114.713mil   2952.898mil  -2114.713mil   2952.898mil  -2114.713mil  T          0.00 0.1uF          
+C45        K_0402_C          1659.693mil  -1897.122mil   1641.193mil  -1897.122mil   1641.193mil  -1897.122mil  T        360.00 100pF          
+C46        K_0402_C          1305.344mil   -1607.72mil   1323.844mil   -1607.72mil   1323.844mil   -1607.72mil  T        180.00 100pF          
+C50        C_0603(1608)_TDK   1874.756mil  -2257.665mil   1874.756mil  -2257.665mil   1874.756mil  -2285.224mil  T         90.00 10uF           
+C48        K_0402_C          1514.237mil  -2297.136mil   1514.237mil  -2315.636mil   1514.237mil  -2315.636mil  T         90.00 100pF          
+C54        K_0402_C          4336.495mil  -3081.912mil   4354.995mil  -3081.912mil   4354.995mil  -3081.912mil  T        180.00 100pF          
+C55        K_0402_C          4338.613mil  -3348.519mil   4357.113mil  -3348.519mil   4357.113mil  -3348.519mil  T        180.00 100pF          
+C56        K_0402_C           4330.96mil  -2561.279mil    4312.46mil  -2561.279mil    4312.46mil  -2561.279mil  T        360.00 100pF          
+C57        K_0402_C          2566.767mil  -1743.914mil   2566.767mil  -1725.414mil   2566.767mil  -1725.414mil  T        270.00 100pF          
+C58        K_0402_C           994.643mil  -1417.002mil   1013.143mil  -1417.002mil   1013.143mil  -1417.002mil  T        180.00 100pF          
+CN1        DM3CS             1913.731mil   -447.028mil    1638.14mil   -323.996mil     2165.7mil   -323.996mil  T         90.00 DM3CS-SF       
+CN2        TE_2-1634688-0    4064.563mil  -2807.988mil   4114.563mil  -3257.988mil   4114.563mil  -3257.988mil  T         90.00 JTAG           
+CN3        USB-B_-_TE_292304-1    421.456mil  -1240.158mil    514.173mil   -1289.37mil    514.173mil   -1289.37mil  T        360.00 USB-B          
+D1         Diodes_Inc_SMA    5097.125mil   -817.523mil   5175.865mil   -817.523mil   5175.865mil   -817.523mil  T        180.00 Schottky DFLS1100
+D2         Diodes_Inc_SMA    4674.306mil  -1112.106mil   4753.046mil  -1112.106mil   4753.046mil  -1112.106mil  T        180.00 B140-13-F      
+D3         BAS70_Diodes_Inc   1559.703mil   -2432.96mil   1520.333mil  -2395.559mil   1599.073mil   -2432.96mil  T        270.00 Schottky low leakage
+FB1_EEnc   R_0603_Pan        1518.097mil  -2960.084mil    1546.64mil  -2960.084mil    1546.64mil  -2960.084mil  T        180.00 30 Ohm         
+FB1_XEnc   R_0603_Pan        2498.722mil  -3376.638mil   2498.722mil  -3348.095mil   2498.722mil  -3348.095mil  T        270.00 30 Ohm         
+FB1_YEnc   R_0603_Pan        3271.243mil   -322.673mil   3271.243mil   -351.217mil   3271.243mil   -351.217mil  T         90.00 30 Ohm         
+FB1_ZEnc   R_0603_Pan        1499.471mil  -2669.337mil   1528.014mil  -2669.337mil   1528.014mil  -2669.337mil  T        180.00 30 Ohm         
+J1         YuenFung_DC-078HS-RS    216.535mil   -492.126mil     -78.74mil   -492.126mil    393.701mil   -492.126mil  T         90.00 Center Positive
+J2         U.FL-R-SMT(10)_Hirose       5590mil  -3047.544mil       5590mil  -3017.524mil       5590mil  -3017.524mil  T        180.00 RF connector   
+L1         SRN6045_BOURNS    5246.219mil   -612.523mil   5330.865mil   -612.523mil   5330.865mil   -612.523mil  T        180.00 15uH           
+L2         R_0603_Pan        2751.322mil  -1917.252mil   2751.322mil  -1888.708mil   2751.322mil  -1888.708mil  T        270.00 BEAD           
+L3         L_1008_2520_mu    4744.322mil  -1253.106mil   4699.046mil  -1253.106mil   4699.046mil  -1253.106mil  T        360.00 LQM2HPN2R2MG0L 
+L4         L_0402_Pan_-_no-outline       5590mil  -2669.669mil       5590mil      -2649mil       5590mil      -2649mil  T        270.00 3.6nH          
+P1         TE_292132-4       5708.527mil  -1094.615mil   5708.527mil  -1212.725mil   5708.527mil  -1212.725mil  T        270.00 292132-4       
+P5         Berg_Strip,_10_pin   2460.063mil  -2347.501mil   2910.063mil  -2347.501mil   2910.063mil  -2347.501mil  T        180.00 Bergstick 10 pos
+Q1         SOT-23             851.901mil  -1366.371mil    891.898mil  -1366.889mil    811.893mil  -1403.871mil  T         90.00 MMBT3904       
+Q2         SOT-23             860.731mil  -1523.648mil    820.734mil  -1523.129mil    900.739mil  -1486.148mil  T        270.00 MMBT3904       
+Q3         TSOP-6            1533.675mil  -2022.017mil   1571.076mil  -1974.773mil   1496.273mil  -2069.261mil  T        180.00 AO6400         
+Q4         TSOP-6            1323.956mil  -1487.638mil   1286.554mil  -1534.882mil   1361.357mil  -1440.394mil  T          0.00 AO6400         
+R1_EMtr    R_0402_Pan        2161.583mil  -3087.893mil   2161.583mil  -3067.716mil   2161.583mil  -3067.716mil  T        270.00 10K            
+R1_XMtr    R_0402_Pan         3305.21mil  -2785.882mil    3305.21mil  -2806.059mil    3305.21mil  -2806.059mil  T         90.00 10K            
+R1_YMtr    R_0402_Pan         3786.87mil   -797.197mil    3786.87mil    -777.02mil    3786.87mil    -777.02mil  T        270.00 10K            
+R1_ZMtr    R_0402_Pan        3868.568mil  -1354.753mil   3868.568mil   -1374.93mil   3868.568mil   -1374.93mil  T         90.00 10K            
+R2_EMtr    R_0402_Pan        2043.473mil  -3185.334mil   2043.473mil  -3205.511mil   2043.473mil  -3205.511mil  T         90.00 10K            
+R2_XMtr    R_0402_Pan         3423.32mil  -2688.441mil    3423.32mil  -2668.264mil    3423.32mil  -2668.264mil  T        270.00 10K            
+R2_YMtr    R_0402_Pan         3668.76mil   -894.638mil    3668.76mil   -914.815mil    3668.76mil   -914.815mil  T         90.00 10K            
+R2_ZMtr    R_0402_Pan        3986.678mil  -1257.312mil   3986.678mil  -1237.135mil   3986.678mil  -1237.135mil  T        270.00 10K            
+R3_EMtr    R_0402_Pan        1925.362mil  -3185.334mil   1925.362mil  -3205.511mil   1925.362mil  -3205.511mil  T         90.00 10K            
+R3_XMtr    R_0402_Pan         3541.43mil  -2688.441mil    3541.43mil  -2668.264mil    3541.43mil  -2668.264mil  T        270.00 10K            
+R3_YMtr    R_0402_Pan        3550.649mil   -894.638mil   3550.649mil   -914.815mil   3550.649mil   -914.815mil  T         90.00 10K            
+R3_ZMtr    R_0402_Pan        4104.788mil  -1257.312mil   4104.788mil  -1237.135mil   4104.788mil  -1237.135mil  T        270.00 10K            
+R4_EEnc    R_0402_Pan_no_outline   1502.262mil  -3057.299mil   1482.085mil  -3057.299mil   1482.085mil  -3057.299mil  T        360.00 100            
+R4_XEnc    R_0402_Pan_no_outline   2926.684mil  -3385.521mil   2906.507mil  -3385.521mil   2906.507mil  -3385.521mil  T        360.00 100            
+R4_YEnc    R_0402_Pan_no_outline   3098.027mil   -380.523mil   3098.027mil   -360.346mil   3098.027mil   -360.346mil  T        270.00 100            
+R4_ZEnc    R_0402_Pan_no_outline   1498.676mil  -2800.868mil   1478.499mil  -2800.868mil   1478.499mil  -2800.868mil  T        360.00 100            
+R5_EEnc    R_0402_Pan        1500.007mil  -3132.844mil    1479.83mil  -3132.844mil    1479.83mil  -3132.844mil  T        360.00 100            
+R5_XEnc    R_0402_Pan          2928.5mil  -3444.545mil   2908.323mil  -3444.545mil   2908.323mil  -3444.545mil  T        360.00 100            
+R5_YEnc    R_0402_Pan        3030.794mil   -378.754mil   3030.794mil   -358.577mil   3030.794mil   -358.577mil  T        270.00 100            
+R5_ZEnc    R_0402_Pan        1499.797mil  -2860.556mil    1479.62mil  -2860.556mil    1479.62mil  -2860.556mil  T        360.00 100            
+R6         R_0402_Pan        2296.699mil   -295.634mil   2296.699mil   -275.456mil   2296.699mil   -275.456mil  T        270.00 47K            
+R7         R_0402_Pan_no_outline   5306.187mil  -2068.982mil   5306.187mil  -2089.159mil   5306.187mil  -2089.159mil  T         90.00 100K           
+R8         R_0402_Pan_no_outline   5306.158mil  -2141.934mil   5306.158mil  -2121.757mil   5306.158mil  -2121.757mil  T        270.00 10K            
+R9         R_0402_Pan        5179.421mil  -1967.623mil   5179.421mil  -1947.445mil   5179.421mil  -1947.445mil  T        270.00 1K             
+R10        R_0402_Pan        2294.136mil   -433.143mil   2294.136mil    -453.32mil   2294.136mil    -453.32mil  T         90.00 47K            
+R11        R_0402_Pan        1571.359mil   -359.755mil   1571.359mil   -339.577mil   1571.359mil   -339.577mil  T        270.00 47K            
+R12        R_0402_Pan         4573.68mil   -604.139mil    4573.68mil   -583.961mil    4573.68mil   -583.961mil  T        270.00 Rt_1           
+R13        R_0402_Pan         5242.66mil   -934.411mil   5262.837mil   -934.411mil   5262.837mil   -934.411mil  T        180.00 Rfb2           
+R14        R_0603_Pan        4917.731mil    -820.35mil   4917.731mil   -848.893mil   4917.731mil   -848.893mil  T         90.00 Rsns_1         
+R58        R_0402_Pan        5161.298mil   -954.588mil   5161.298mil   -934.411mil   5161.298mil   -934.411mil  T        270.00 Rfb1           
+R16        R_0402_Pan        2695.046mil  -1919.927mil   2695.046mil   -1899.75mil   2695.046mil   -1899.75mil  T        270.00 47             
+R17        R_0402_Pan        2650.472mil  -1927.268mil   2650.472mil  -1907.091mil   2650.472mil  -1907.091mil  T        270.00 Res3           
+R18        R_0402_Pan        2334.142mil  -1733.847mil   2313.965mil  -1733.847mil   2313.965mil  -1733.847mil  T          0.00 0 ohm          
+R19        R_0402_Pan        4334.709mil  -3027.595mil   4314.532mil  -3027.595mil   4314.532mil  -3027.595mil  T        360.00 Res1           
+R20        R_0402_Pan        5041.491mil  -1968.432mil   5061.669mil  -1968.432mil   5061.669mil  -1968.432mil  T        180.00 1K             
+R21        R_0402_Pan        4335.903mil  -3193.201mil    4356.08mil  -3193.201mil    4356.08mil  -3193.201mil  T        180.00 Res1           
+R22        R_0402_Pan        4840.324mil  -2005.894mil   4860.501mil  -2005.894mil   4860.501mil  -2005.894mil  T        180.00 0              
+R23        R_0402_Pan        4338.906mil  -3299.727mil   4318.729mil  -3299.727mil   4318.729mil  -3299.727mil  T        360.00 Res1           
+R24        R_0402_Pan        4678.044mil  -1997.101mil   4678.044mil  -1976.924mil   4678.044mil  -1976.924mil  T        270.00 No Load        
+R25        R_0402_Pan        4634.194mil  -1997.682mil   4634.194mil  -1977.505mil   4634.194mil  -1977.505mil  T        270.00 No Load        
+R26        R_0402_Pan        5314.519mil  -3327.353mil   5314.519mil   -3347.53mil   5314.519mil   -3347.53mil  T         90.00 No Load        
+R127       R_0402_Pan        4328.847mil  -2436.714mil   4328.847mil  -2456.891mil   4328.847mil  -2456.891mil  T         90.00 Res1           
+R128       R_0402_Pan        4330.249mil  -2329.935mil   4330.249mil  -2350.112mil   4330.249mil  -2350.112mil  T         90.00 Res1           
+R129       R_0402_Pan        5244.289mil  -1139.251mil   5244.289mil  -1159.428mil   5244.289mil  -1159.428mil  T         90.00 10K            
+R30        R_0805_Pan        5420.039mil  -1195.324mil   5420.039mil  -1241.584mil   5420.039mil  -1241.584mil  T         90.00 150            
+R31        R_0402_Pan        2562.828mil  -1831.304mil   2542.651mil  -1831.304mil   2542.651mil  -1831.304mil  T        360.00 100            
+R32        R_0402_Pan        2087.119mil  -1446.737mil   2066.942mil  -1446.737mil   2066.942mil  -1446.737mil  T        360.00 10K            
+R33        R_0402_Pan        1792.133mil  -1470.649mil    1812.31mil  -1470.649mil    1812.31mil  -1470.649mil  T        180.00 10K            
+R34        R_0402_Pan        1102.734mil  -1120.732mil   1122.911mil  -1120.732mil   1122.911mil  -1120.732mil  T        180.00 0              
+R35        R_0402_Pan        1102.734mil  -1160.732mil   1122.911mil  -1160.732mil   1122.911mil  -1160.732mil  T        180.00 0              
+R136       R_0603_Pan        1011.161mil  -1186.741mil   1011.161mil  -1215.285mil   1011.161mil  -1215.285mil  T         90.00 1.5K           
+R137       R_0603_Pan         620.515mil   -799.012mil    620.515mil   -770.468mil    620.515mil   -770.468mil  T        270.00 1M             
+R138       R_0402_Pan         837.297mil  -1258.403mil    857.474mil  -1258.403mil    857.474mil  -1258.403mil  T        180.00 10K            
+R139       R_0402_Pan         720.208mil  -1329.659mil    740.385mil  -1329.659mil    740.385mil  -1329.659mil  T        180.00 36K            
+R140       R_0402_Pan        1014.713mil  -1560.087mil    994.536mil  -1560.087mil    994.536mil  -1560.087mil  T          0.00 47K            
+R41        R_0402_Pan        2860.218mil  -2176.341mil   2880.395mil  -2176.341mil   2880.395mil  -2176.341mil  T        180.00 124k           
+R42        R_0402_Pan        2970.785mil  -2181.174mil   2990.963mil  -2181.174mil   2990.963mil  -2181.174mil  T        180.00 Res1           
+R43        R_0402_Pan        2754.288mil   -428.079mil   2734.111mil   -428.079mil   2734.111mil   -428.079mil  T        360.00 10K            
+R45        R_0603_Pan        1598.386mil  -2292.904mil   1598.386mil  -2321.448mil   1598.386mil  -2321.448mil  T         90.00 3.4k 0.1%      
+R146       R_0402_Pan        1705.156mil  -2319.024mil   1684.979mil  -2319.024mil   1684.979mil  -2319.024mil  T        360.00 100            
+R48        R_0402_Pan        5055.544mil   -3328.31mil   5055.544mil  -3348.488mil   5055.544mil  -3348.488mil  T         90.00 0              
+Ren1       R_0402_Pan        4623.951mil  -1508.656mil   4644.128mil  -1508.656mil   4644.128mil  -1508.656mil  T        180.00 CRCW040210K0FKED
+Rfb1       R_0402_Pan        4805.046mil  -1536.929mil   4805.046mil  -1557.106mil   4805.046mil  -1557.106mil  T         90.00 CRCW040210K0FKED
+Rfb2       R_0402_Pan         4867.89mil  -1485.403mil    4867.89mil  -1465.226mil    4867.89mil  -1465.226mil  T        270.00 CRCW040249K9FKED
+SW1        SW_TE_1825910     1731.345mil  -1219.315mil   1603.392mil  -1307.898mil   1603.392mil  -1130.732mil  T         90.00 SW TACT TE     
+T1         CM3421Y600R-10     1052.12mil   -565.681mil    886.372mil   -509.579mil    886.372mil   -509.579mil  T        360.00 Trans Cupl     
+TP1        TestPoint         2335.958mil  -2037.997mil   2335.958mil  -2037.997mil   2335.958mil  -2037.997mil  T        180.00 Test Point     
+U1_EMtr    SOICN-8_LJ_w_Vias   2000.363mil  -2947.637mil   1925.363mil  -3057.874mil   1925.363mil  -3057.874mil  T          0.00 Allegro A4953ELJTR-T
+U1_XMtr    SOICN-8_LJ_w_Vias    3466.43mil  -2926.138mil    3541.43mil  -2815.901mil    3541.43mil  -2815.901mil  T        180.00 Allegro A4953ELJTR-T
+U1_YMtr    SOICN-8_LJ_w_Vias    3625.65mil   -656.941mil    3550.65mil   -767.178mil    3550.65mil   -767.178mil  T        360.00 Allegro A4953ELJTR-T
+U1_ZMtr    SOICN-8_LJ_w_Vias   4029.788mil  -1495.009mil   4104.788mil  -1384.773mil   4104.788mil  -1384.773mil  T        180.00 Allegro A4953ELJTR-T
+U3         LQFP100_N         2542.651mil  -1319.493mil   2542.651mil  -1319.493mil    2306.43mil  -1616.737mil  T         90.00 STM32F103VFT6  
+U4         SDE06A_full       4738.046mil  -1404.106mil   4738.046mil  -1404.106mil   4793.164mil  -1441.508mil  T        180.00 LMR10510       
+U5         SDE06A_full       2089.517mil  -1920.753mil   2089.517mil  -1920.753mil   2052.115mil  -1975.871mil  T         90.00 LP38691SD-3.3/NOPB
+U6         SOT-666            901.872mil  -1131.021mil    870.573mil  -1111.336mil    870.573mil  -1111.336mil  T        270.00 USBLC6-2P6     
+Y1         NX2520            2497.375mil   -1955.32mil   2522.965mil  -1988.784mil   2522.965mil  -1988.784mil  T         90.00 16MHz          
+C59        K_0402_C          1799.373mil  -2290.624mil   1799.373mil  -2309.124mil   1799.373mil  -2309.124mil  T         90.00 0.1uF          
+R62        R_0402_Pan        1148.601mil  -1496.508mil   1148.601mil  -1516.685mil   1148.601mil  -1516.685mil  T         90.00 10K            
+R63        R_0402_Pan        1731.501mil  -2021.724mil   1731.501mil  -2001.547mil   1731.501mil  -2001.547mil  T        270.00 10K            
+R64        R_0402_Pan        1703.454mil  -2257.658mil   1683.277mil  -2257.658mil   1683.277mil  -2257.658mil  T        360.00 100            
+R165       R_0402_Pan        2883.403mil  -1931.224mil   2863.226mil  -1931.224mil   2863.226mil  -1931.224mil  T        360.00 0 ohm          
+C72        K_0402_C          3168.344mil  -3448.757mil   3168.344mil  -3430.257mil   3168.344mil  -3430.257mil  T        270.00 100pF          
+C73        K_0402_C          2627.204mil  -3323.612mil   2627.204mil  -3342.112mil   2627.204mil  -3342.112mil  T         90.00 100nF          
+C74        K_0402_C           3173.52mil    -316.43mil    3173.52mil    -334.93mil    3173.52mil    -334.93mil  T         90.00 100nF          
+C75        K_0402_C           1603.85mil  -3251.761mil    1585.35mil  -3251.761mil    1585.35mil  -3251.761mil  T        360.00 100nF          
+C76        K_0402_C           349.489mil    -201.61mil    330.989mil    -201.61mil    330.989mil    -201.61mil  T        360.00 100nF          
+R27        R_0402_Pan        5356.342mil  -3326.841mil   5356.342mil  -3347.019mil   5356.342mil  -3347.019mil  T         90.00 No Load        
+R29        R_0402_Pan        5161.868mil  -3328.561mil   5161.868mil  -3348.738mil   5161.868mil  -3348.738mil  T         90.00 0              
+R36        R_0402_Pan        5102.387mil  -3327.918mil   5102.387mil  -3348.095mil   5102.387mil  -3348.095mil  T         90.00 0              
+R37        R_0402_Pan        4995.782mil  -3327.463mil   4995.782mil   -3347.64mil   4995.782mil   -3347.64mil  T         90.00 0              
+R38        R_0402_Pan_no_outline   4697.689mil  -3326.475mil   4697.689mil  -3346.652mil   4697.689mil  -3346.652mil  T         90.00 0              
+R39        R_0402_Pan_no_outline   4661.837mil  -3326.438mil   4661.837mil  -3346.615mil   4661.837mil  -3346.615mil  T         90.00 No Load        
+R40        R_0402_Pan_no_outline   4625.521mil  -3326.841mil   4625.521mil  -3347.019mil   4625.521mil  -3347.019mil  T         90.00 No Load        
+R46        R_0402_Pan        5207.168mil  -3328.875mil   5207.168mil  -3308.698mil   5207.168mil  -3308.698mil  T        270.00 0              
+R65        R_0402_Pan_no_outline    4551.59mil  -3327.144mil    4551.59mil  -3306.967mil    4551.59mil  -3306.967mil  T        270.00 0              
+R66        R_0402_Pan_no_outline   4586.046mil  -3327.144mil   4586.046mil  -3306.967mil   4586.046mil  -3306.967mil  T        270.00 0              
+R68        R_0402_Pan         4906.79mil  -3328.148mil    4906.79mil  -3307.971mil    4906.79mil  -3307.971mil  T        270.00 No Load        
+R73        R_0402_Pan_no_outline       5590mil   -2803.45mil       5590mil  -2783.273mil       5590mil  -2783.273mil  T        270.00 0              
+R74        R_0402_Pan_no_outline       5590mil  -2843.804mil       5590mil  -2823.627mil       5590mil  -2823.627mil  T        270.00 0              
+U11        CC3100MOD         5029.421mil  -2598.636mil   5029.421mil  -2598.636mil   4712.492mil  -2223.636mil  T        270.00 CC3100MODR     
+C64        K_0402_C_-_no_outline     5571.5mil  -2612.927mil       5553mil  -2612.927mil       5553mil  -2612.927mil  T        360.00 1.0pF          
+R57        R_0402_Pan        5689.049mil  -2031.973mil   5689.049mil  -2011.796mil   5689.049mil  -2011.796mil  T        270.00 33K            
+R56        R_0402_Pan        4293.506mil  -3530.363mil   4313.683mil  -3530.363mil   4313.683mil  -3530.363mil  T        180.00 Res1           
+R15        R_0402_Pan          5437.6mil  -2423.974mil   5457.777mil  -2423.974mil   5457.777mil  -2423.974mil  T        180.00 0              
+R144       R_0402_Pan        2658.364mil   -354.981mil   2658.364mil   -375.158mil   2658.364mil   -375.158mil  T         90.00 100            
+P3         Berg_Strip,_2_pin_-_english   4021.258mil  -3547.227mil   4071.258mil  -3547.227mil   4071.258mil  -3547.227mil  T        180.00 Bergstick 2 pos
+R77        R_0402_Pan        4650.214mil  -3127.101mil   4650.214mil  -3106.924mil   4650.214mil  -3106.924mil  T        270.00 33K            
+C65        C_1206(3216)_TDK   4469.675mil  -2395.937mil   4469.576mil  -2395.937mil   4534.734mil  -2395.937mil  T        180.00 100uF          
+C66        C_1206(3216)_TDK   4469.311mil  -2263.212mil   4469.213mil  -2263.212mil    4534.37mil  -2263.212mil  T        180.00 100uF          
+C47        K_0402_C          4422.458mil  -1957.984mil   4403.958mil  -1957.984mil   4403.958mil  -1957.984mil  T        360.00 1uF            
+C51        K_0402_C          4505.668mil  -3009.445mil   4505.668mil  -3027.945mil   4505.668mil  -3027.945mil  T         90.00 100nF          
+C52        K_0402_C          5689.999mil  -3278.653mil   5708.499mil  -3278.653mil   5708.499mil  -3278.653mil  T        180.00 100nF          
+
